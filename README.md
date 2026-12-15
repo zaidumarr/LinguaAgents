@@ -39,3 +39,7 @@ Compare two independently trained speaker/listener pairs at 12,000 rounds per pa
 ## Neural composition and transmission (experimental)
 
 Run the neural experiment in the browser or `node scripts/benchmark.mjs`. A 3→5→3 tanh network per attribute and message slot learns via reward; the architecture deliberately imposes factorization. Six training pairs exclude the three diagonal pairs. Report training and held-out greedy accuracy separately. New generations imitate frozen teacher symbols and learn decoding with attribute feedback; this is guided cultural transmission, not wholly unsupervised teaching. Export raw JSON, including seed, split, architecture and generation metrics. No general language or grammar claim.
+
+## Multilingual lab and encrypted exports
+
+Train two independently initialized word-prediction policies using Urdu, Arabic, Russian, Spanish, German or Japanese. Six of eight manually aligned words are trained by feedback; two held-out words remain untrained. Report expected accuracy, ties, entropy and uniform replacement noise. This is vocabulary association, not translation of unseen words or grammar. Browser JSON export and optional standard AES-256-GCM authenticated file encryption use Web Crypto (HTTPS/localhost); no credentials or network required. See docs/MULTILINGUAL.md.
