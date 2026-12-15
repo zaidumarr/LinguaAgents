@@ -35,3 +35,7 @@ In GitHub Settings → Pages, choose Deploy from a branch, main, /(root), Save. 
 ## v2: isolated dialect laboratory
 
 Compare two independently trained speaker/listener pairs at 12,000 rounds per pair. The cross-decoding matrix tests each speaker against each listener's greedy decoder over all six concepts, including signals the other community may not use. Vocabulary agreement is the fraction of concepts assigned identical signals. This is a controlled toy model, not evidence of syntax or natural-language translation. The existing single-population and newcomer experiments remain unchanged.
+
+## Neural composition and transmission (experimental)
+
+Run the neural experiment in the browser or `node scripts/benchmark.mjs`. A 3→5→3 tanh network per attribute and message slot learns via reward; the architecture deliberately imposes factorization. Six training pairs exclude the three diagonal pairs. Report training and held-out greedy accuracy separately. New generations imitate frozen teacher symbols and learn decoding with attribute feedback; this is guided cultural transmission, not wholly unsupervised teaching. Export raw JSON, including seed, split, architecture and generation metrics. No general language or grammar claim.
