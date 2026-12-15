@@ -31,3 +31,7 @@ Contributions welcome. MIT licensed.
 ## Public hosting
 
 In GitHub Settings → Pages, choose Deploy from a branch, main, /(root), Save. The public URL appears after a successful deployment.
+
+## v2: isolated dialect laboratory
+
+Compare two independently trained speaker/listener pairs at 12,000 rounds per pair. The cross-decoding matrix tests each speaker against each listener's greedy decoder over all six concepts, including signals the other community may not use. Vocabulary agreement is the fraction of concepts assigned identical signals. This is a controlled toy model, not evidence of syntax or natural-language translation. The existing single-population and newcomer experiments remain unchanged.
