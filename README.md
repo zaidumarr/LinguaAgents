@@ -4,6 +4,8 @@ An open research playground for emergent agent-to-agent communication, from Serv
 
 ## Run
 
+**Quick start:** Download [`play.html`](./play.html) using GitHub's Download raw file button, then open it directly in your browser. It is a generated offline bundle of the engine and interface; edit `engine.mjs` and `index.html` for development.
+
 No dependencies or credentials. With Python 3, run `python3 -m http.server 8000` in this directory and visit http://localhost:8000. With Node.js 18+, run `node --test test.mjs`.
 
 ## Experiment
@@ -25,3 +27,7 @@ This is a compact reinforcement-learning model, not an LLM, natural language gen
 - Baselines, ablations, multi-seed reporting and checkpoint exports
 
 Contributions welcome. MIT licensed.
+
+## Public hosting
+
+In GitHub Settings → Pages, choose Deploy from a branch, main, /(root), Save. The public URL appears after a successful deployment.
