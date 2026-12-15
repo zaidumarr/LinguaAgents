@@ -1,0 +1,7 @@
+# Multilingual experiment and encryption
+
+Six scripts/languages, eight manually aligned concepts each. Two directional categorical policies are independently initialized with shuffled target dictionaries. Each sees a native-script word, predicts a foreign word, and gets correctness reward (+1 or -0.25). The evaluator uses aligned concept indices; the policies receive no English or dictionary mapping. This is supervised reward feedback, not autonomous discovery of natural language. Six concepts sampled for training; two withheld entirely. Chance 1/8. Expected held-out accuracy remains at chance: no character/subword features. Noise is evaluation-only uniform replacement including the original word. Metrics are exact expectations, not independent sampled trials. Compare all seeds and directions; do not claim grammar, general translation or encryption from vocabulary.
+
+Encryption: Web Crypto AES-256-GCM, 128-bit random salt, 96-bit random nonce, PBKDF2-SHA256 600000 iterations, 128-bit tag, authenticated schema label. Strict envelope checks and 1 MiB plaintext cap. Strong unique passphrase required; no password recovery or remote key storage. Not audited and not an agent-to-agent encrypted network protocol.
+
+Reproduce: node scripts/multilingual-benchmark.mjs > multilingual-results.json; node --test test.mjs. Browser export contains the same metrics. Native-language review of the small manually authored lexicon is encouraged.
